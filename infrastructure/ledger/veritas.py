@@ -1,0 +1,1 @@
+# veritas.py - placeholder for infrastructure/ledger

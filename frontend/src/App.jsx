@@ -1,0 +1,1 @@
+# App.jsx - placeholder for frontend/src

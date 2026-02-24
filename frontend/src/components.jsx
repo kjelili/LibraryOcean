@@ -1,0 +1,1 @@
+# components.jsx - placeholder for frontend/src

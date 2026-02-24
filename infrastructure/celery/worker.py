@@ -1,0 +1,1 @@
+# worker.py - placeholder for infrastructure/celery

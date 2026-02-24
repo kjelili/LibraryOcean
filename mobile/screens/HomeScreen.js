@@ -1,0 +1,1 @@
+# HomeScreen.js - placeholder for mobile/screens
